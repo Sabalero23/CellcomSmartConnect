@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Sabalero23/CellcomSmartConnect/main/icon.png" width="120" alt="Cellcom Smart Connect">
+  <img src="main/icon.png" width="120" alt="Cellcom Smart Connect">
 </p>
 
 <h1 align="center">CELLCOM SMART CONNECT</h1>
