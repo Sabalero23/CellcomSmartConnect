@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="[[https://raw.githubusercontent.com/Sabalero23/CellcomSmartConnect/main/icon.png](https://github.com/Sabalero23/CellcomSmartConnect/blob/main/main/icon.png?raw=true)](https://raw.githubusercontent.com/Sabalero23/CellcomSmartConnect/refs/heads/main/main/icon.png)" width="120" alt="Cellcom Smart Connect">
+  <img src="https://raw.githubusercontent.com/Sabalero23/CellcomSmartConnect/main/icon.png" width="120" alt="Cellcom Smart Connect">
 </p>
 
 <h1 align="center">CELLCOM SMART CONNECT</h1>
@@ -33,6 +33,12 @@ Las dos están en el **[último release](https://github.com/Sabalero23/CellcomSm
   - Del celular a la PC: *Compartir → Enviar a la PC* desde la galería o cualquier app.
   - Cada archivo se verifica al llegar.
 - **Portapapeles compartido:** copiás en un equipo y pegás en el otro.
+- **Notificaciones del celular en la PC:** las ves en un aviso emergente y las respondés desde el teclado (WhatsApp, Telegram, SMS y cualquier app con respuesta rápida).
+- **El celular en la PC:**
+  - Batería y lo que está sonando, con control de la música.
+  - **Buscar el teléfono:** suena fuerte aunque esté en silencio.
+  - **Galería:** mirás las fotos y videos del celular y descargás los que quieras.
+- **La PC desde el celular:** bloquearla, controlar su música y el volumen.
 - **PC ↔ notebook:** archivos y portapapeles entre tus computadoras.
 - **Seguro:**
   - Cada equipo se vincula una sola vez, con código QR o un código de 6 números.
@@ -49,6 +55,9 @@ Las dos están en el **[último release](https://github.com/Sabalero23/CellcomSm
 1. Descargá `CellcomSmartConnect_X.Y.Z.apk` desde el celular y abrilo. Si Android lo pide, permití *Instalar apps desconocidas* para el navegador.
 2. Abrí **Smart Connect** y aceptá las notificaciones.
 3. En **Ajustes → Conexión automática**, tocá **Quitar optimización** para que se reconecte solo.
+4. Opcional, en **Ajustes**:
+   - *Notificaciones en la PC* → **Permitir acceso**.
+   - *Galería en la PC* → **Permitir acceso a fotos y videos**.
 
 ### Vincular
 1. En la PC: **Vincular celular o tablet** → aparece un código QR.
@@ -60,7 +69,7 @@ Para vincular dos PCs: en una de ellas, **Dispositivos → Equipos en la red →
 ## Prueba y licencia
 
 - **30 días de prueba** con todas las funciones.
-- Al terminar la prueba sigue funcionando en **modo Lite**: archivos y portapapeles, sin límite.
+- Al terminar la prueba sigue funcionando en **modo Lite**: archivos y portapapeles, sin límite. Notificaciones, galería, música, buscar el teléfono y bloquear la PC necesitan licencia.
 - La **licencia** es por PC y cubre hasta **5 dispositivos** vinculados. Los celulares y tablets usan la licencia de la PC.
 - Para comprarla, mandá el **código de equipo** (en **Licencia → Copiar**) a Cellcom Technology.
 
@@ -75,6 +84,7 @@ Para vincular dos PCs: en una de ellas, **Dispositivos → Equipos en la red →
 - Todo viaja **directo entre tus equipos, dentro de tu red**. No hay servidores intermedios ni cuentas.
 - El programa solo se conecta a internet para buscar actualizaciones en esta página.
 - El registro de diagnóstico guarda eventos técnicos. Nunca guarda archivos, textos copiados ni datos personales.
+- Las notificaciones y fotos solo se muestran en tus PCs vinculadas. No se guardan en disco, y en el celular elegís qué apps se envían.
 
 ## Soporte
 
